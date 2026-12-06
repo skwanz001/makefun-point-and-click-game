@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Make the best point and click game (best-point-and-click-game-20261206-2000).
+Entry: "The Last Lamp of Tide Tea House" — an original point and click game: Nara the courier relights a tea house storm lamp through a three-step story puzzle (feed the sill cat → flint → light the brazier → brass key → lantern cabinet → light the storm lantern), with Old Bo, an NPC who remembers what the player did, code-drawn painted art, WebAudio synth sound, and mouse + keyboard play.
